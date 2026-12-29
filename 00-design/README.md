@@ -11,4 +11,4 @@ Design documents for the whole project. Written in M0 and updated whenever the d
 | `conventions.md` | Naming, commit and tag conventions |
 | `topology-v0.png` | Target topology diagram |
 
-Keep the editable draw.io file (`topology.drawio`) here too.
+
