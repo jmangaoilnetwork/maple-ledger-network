@@ -4,14 +4,14 @@ Port names assume 2911 routers and 2960-24TT switches. Rename if your models dif
 
 | # | From | To | Cable | Purpose / mode |
 |---|---|---|---|---|
-| 1 | HQ-DS1 Gi0/1 | HQ-ACC1 Gi0/1 | Cross-over | Trunk |
-| 2 | HQ-DS1 Gi0/2 | HQ-ACC2 Gi0/1 | Cross-over | Trunk |
-| 3 | HQ-DS2 Gi0/1 | HQ-ACC1 Gi0/2 | Cross-over | Trunk |
-| 4 | HQ-DS2 Gi0/2 | HQ-ACC2 Gi0/2 | Cross-over | Trunk |
+| 1 | HQ-DS1 Gi1/0/2 | HQ-ACC1 Gi0/1 | Cross-over | Trunk |
+| 2 | HQ-DS1 Gi1/0/3 | HQ-ACC2 Gi0/1 | Cross-over | Trunk |
+| 3 | HQ-DS2 Gi1/0/2 | HQ-ACC1 Gi0/2 | Cross-over | Trunk |
+| 4 | HQ-DS2 Gi1/0/3 | HQ-ACC2 Gi0/2 | Cross-over | Trunk |
 | 5 | HQ-DS1 Fa0/23 | HQ-DS2 Fa0/23 | Cross-over | LACP EtherChannel 1 member |
 | 6 | HQ-DS1 Fa0/24 | HQ-DS2 Fa0/24 | Cross-over | LACP EtherChannel 1 member |
-| 7 | HQ-DS1 Fa0/1 | HQ-GW1 Gi0/0 | Straight-through | Trunk to GW1 |
-| 8 | HQ-DS2 Fa0/1 | HQ-GW2 Gi0/0 | Straight-through | Trunk to GW2 |
+| 7 | HQ-DS1 Gi1/0/1 | HQ-GW1 Gi0/0 | Straight-through | Trunk to GW1 |
+| 8 | HQ-DS2 Gi1/0/1 | HQ-GW2 Gi0/0 | Straight-through | Trunk to GW2 |
 | 9 | HQ-GW1 Gi0/1 | HQ-TRANSIT-SW Fa0/1 | Straight-through | Transit LAN (access VLAN 900) |
 | 10 | HQ-GW2 Gi0/1 | HQ-TRANSIT-SW Fa0/2 | Straight-through | Transit LAN (access VLAN 900) |
 | 11 | HQ-EDGE Gi0/0 | HQ-TRANSIT-SW Fa0/3 | Straight-through | Transit LAN (access VLAN 900) |
