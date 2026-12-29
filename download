@@ -1,0 +1,19 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit real credentials
+.env
+secrets.*
+*.key
+*.pem
+credentials*
