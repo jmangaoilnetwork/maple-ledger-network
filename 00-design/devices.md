@@ -4,7 +4,7 @@ Models assume Packet Tracer 2911 routers (three Gigabit ports) and 2960-24TT swi
 
 | Device | Packet Tracer type | Role |
 |---|---|---|
-| HQ-DS1, HQ-DS2 | Switch 2960-24TT | Layer 2 distribution; STP roots; EtherChannel |
+| HQ-DS1, HQ-DS2 | Switch 3650-24PS | Layer 3 distribution; STP roots; EtherChannel |
 | HQ-ACC1, HQ-ACC2 | Switch 2960-24TT | Layer 2 access |
 | HQ-TRANSIT-SW | Switch 2960-24TT | Layer 2 only; joins GW1, GW2 and EDGE (access ports, VLAN 900); no management address |
 | HQ-GW1, HQ-GW2 | Router 2911 | Gateway pair: subinterfaces, HSRP, DHCP relay, ACLs, OSPF |
